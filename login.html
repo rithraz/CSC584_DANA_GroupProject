@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DANA - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="flow-box">
+    <strong>STORYBOARD FLOW — Page 2: login.html (Future: login.jsp &rarr; LoginServlet)</strong><br>
+    <strong>ERD Tables:</strong> USERS (checks email, password_hash, role)<br>
+    <strong>From:</strong> <a href="index.html">index.html</a> or <a href="register.html">register.html</a><br>
+    <strong>Goes To (based on USERS.role):</strong>
+    <a href="donor-dashboard.html">donor-dashboard.html</a> |
+    <a href="club-dashboard.html">club-dashboard.html</a> |
+    <a href="admin-dashboard.html">admin-dashboard.html</a>
+</div>
+
+<div class="nav">
+    <a href="index.html">DANA (Sumbang-Siswa)</a>
+    <a href="index.html">&larr; Back to Home</a>
+</div>
+
+<div class="box" style="max-width: 450px;">
+    <h2>User Login</h2>
+    <form>
+        <label>Email (UK):</label>
+        <input type="email" placeholder="student@uitm.edu.my">
+
+        <label>Password:</label>
+        <input type="password" placeholder="Enter password">
+
+        <p><em>Click a button below to simulate LoginServlet role redirect:</em></p>
+        <a class="btn" href="donor-dashboard.html">Login as Donor &rarr;</a><br><br>
+        <a class="btn" href="club-dashboard.html">Login as Club Owner &rarr;</a><br><br>
+        <a class="btn" href="admin-dashboard.html">Login as Admin &rarr;</a>
+    </form>
+    <hr>
+    <a class="btn btn-back" href="index.html">&larr; Back (index.html)</a>
+    <a class="btn btn-back" href="register.html">Register Account &rarr;</a>
+</div>
+
+</body>
+</html>

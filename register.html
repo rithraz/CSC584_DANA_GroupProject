@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DANA - Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="flow-box">
+    <strong>STORYBOARD FLOW — Page 3: register.html (Future: register.jsp &rarr; RegisterServlet)</strong><br>
+    <strong>ERD Tables:</strong> USERS (INSERT), CLUBS (INSERT if role = CLUB_OWNER)<br>
+    <strong>From:</strong> <a href="index.html">index.html</a> or <a href="login.html">login.html</a><br>
+    <strong>Goes To:</strong> <a href="login.html">login.html</a> (after registration)
+</div>
+
+<div class="nav">
+    <a href="index.html">DANA (Sumbang-Siswa)</a>
+    <a href="index.html">&larr; Back to Home</a>
+</div>
+
+<div class="box" style="max-width: 450px;">
+    <h2>Register New Account</h2>
+    <form>
+        <label>Full Name:</label>
+        <input type="text" placeholder="Ahmad Zulkifli">
+
+        <label>Email (Unique):</label>
+        <input type="email" placeholder="ahmad@uitm.edu.my">
+
+        <label>Password:</label>
+        <input type="password" placeholder="Create password">
+
+        <label>Role:</label>
+        <select>
+            <option value="DONOR">DONOR (Supporter)</option>
+            <option value="CLUB_OWNER">CLUB_OWNER (Student Club Representative)</option>
+        </select>
+
+        <label>Club Name (Only if Club Owner):</label>
+        <input type="text" placeholder="e.g. Computer Science Society">
+
+        <label>Club Description (Only if Club Owner):</label>
+        <textarea rows="2" placeholder="Short description of club"></textarea>
+
+        <a class="btn btn-back" href="login.html">&larr; Back (login.html)</a>
+        <a class="btn" href="login.html">Submit &amp; Go to Login &rarr;</a>
+    </form>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DANA - Admin Verification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="flow-box">
+    <strong>STORYBOARD FLOW — Page 9: admin-dashboard.html (Future: admin-dashboard.jsp &rarr; VerifyServlet)</strong><br>
+    <strong>ERD Tables:</strong> CAMPAIGNS JOIN CLUBS (UPDATE status='APPROVED'/'REJECTED', verified_by=admin.user_id)<br>
+    <strong>From:</strong> <a href="login.html">login.html</a> (role=ADMIN)<br>
+    <strong>Goes To:</strong> <a href="campaign-detail.html">campaign-detail.html</a> (Inspect) | <strong>Logout:</strong> <a href="login.html">login.html</a>
+</div>
+
+<div class="nav">
+    <a href="index.html">DANA (Admin Verification Panel)</a>
+    <a href="login.html">Logout</a>
+</div>
+
+<div class="box">
+    <h2>Pending Campaigns Awaiting Verification</h2>
+    <table>
+        <tr>
+            <th>Campaign ID</th>
+            <th>Club Name</th>
+            <th>Title</th>
+            <th>Goal (RM)</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+        <tr>
+            <td>#CP-05</td>
+            <td>Engineering Innovation Club</td>
+            <td>Smart Recycling Bin Prototype</td>
+            <td>2,500.00</td>
+            <td>PENDING</td>
+            <td>
+                <a class="btn" href="campaign-detail.html">Inspect &rarr;</a>
+                <a class="btn" href="admin-dashboard.html" onclick="alert('Campaign APPROVED! verified_by updated.')">Approve</a>
+                <a class="btn btn-back" href="admin-dashboard.html" onclick="alert('Campaign REJECTED!')">Reject</a>
+            </td>
+        </tr>
+    </table>
+    <br>
+    <a class="btn btn-back" href="index.html">&larr; Back to Public Home (index.html)</a>
+</div>
+
+</body>
+</html>

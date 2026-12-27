@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DANA - Make a Pledge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="flow-box">
+    <strong>STORYBOARD FLOW — Page 5: pledge-checkout.html (Future: pledge-checkout.jsp &rarr; PledgeServlet)</strong><br>
+    <strong>ERD Tables:</strong> PLEDGES (INSERT campaign_id, donor_id, amount, pledged_at)<br>
+    <strong>From:</strong> <a href="campaign-detail.html">campaign-detail.html</a><br>
+    <strong>Goes To:</strong> <a href="donor-dashboard.html">donor-dashboard.html</a> | <strong>Back:</strong> <a href="campaign-detail.html">campaign-detail.html</a>
+</div>
+
+<div class="nav">
+    <a href="index.html">DANA (Sumbang-Siswa)</a>
+    <a href="campaign-detail.html">&larr; Back to Campaign</a>
+</div>
+
+<div class="box" style="max-width: 450px;">
+    <h2>Make a Pledge</h2>
+    <p><strong>Campaign:</strong> Solar-Powered Campus Bus Stop (#CP-01)</p>
+    <form>
+        <label>Donation Amount (RM):</label>
+        <input type="number" value="50.00">
+
+        <label>Payment Method:</label>
+        <select>
+            <option>FPX Online Banking</option>
+            <option>DuitNow QR</option>
+            <option>Credit / Debit Card</option>
+        </select>
+
+        <a class="btn btn-back" href="campaign-detail.html">&larr; Back (campaign-detail.html)</a>
+        <a class="btn" href="donor-dashboard.html">Confirm Pledge &rarr;</a>
+    </form>
+</div>
+
+</body>
+</html>

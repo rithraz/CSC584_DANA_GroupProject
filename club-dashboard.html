@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DANA - Club Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="flow-box">
+    <strong>STORYBOARD FLOW — Page 7: club-dashboard.html (Future: club-dashboard.jsp)</strong><br>
+    <strong>ERD Tables:</strong> CLUBS (WHERE owner_id = user_id), CAMPAIGNS (WHERE club_id = club.club_id)<br>
+    <strong>From:</strong> <a href="login.html">login.html</a> (role=CLUB_OWNER) or <a href="create-campaign.html">create-campaign.html</a><br>
+    <strong>Goes To:</strong> <a href="create-campaign.html">create-campaign.html</a>, <a href="campaign-detail.html">campaign-detail.html</a> | <strong>Logout:</strong> <a href="login.html">login.html</a>
+</div>
+
+<div class="nav">
+    <a href="index.html">DANA (Club Owner Portal)</a>
+    <a href="create-campaign.html">+ Create Campaign</a>
+    <a href="login.html">Logout</a>
+</div>
+
+<div class="box">
+    <h2>Club Info: Engineering Innovation Club</h2>
+    <p><strong>Description:</strong> Student society focused on renewable energy and campus engineering projects.</p>
+    <a class="btn" href="create-campaign.html">+ Create New Campaign &rarr;</a>
+</div>
+
+<div class="box">
+    <h2>Our Submitted Campaigns</h2>
+    <table>
+        <tr>
+            <th>Campaign ID</th>
+            <th>Title</th>
+            <th>Goal (RM)</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+        <tr>
+            <td>#CP-01</td>
+            <td>Solar-Powered Campus Bus Stop</td>
+            <td>5,000.00</td>
+            <td>APPROVED</td>
+            <td><a class="btn" href="campaign-detail.html">View &rarr;</a></td>
+        </tr>
+        <tr>
+            <td>#CP-05</td>
+            <td>Smart Recycling Bin Prototype</td>
+            <td>2,500.00</td>
+            <td>PENDING (Awaiting Admin)</td>
+            <td>-</td>
+        </tr>
+    </table>
+    <br>
+    <a class="btn btn-back" href="index.html">&larr; Back to Home (index.html)</a>
+</div>
+
+</body>
+</html>
