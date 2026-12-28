@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DANA - Create Campaign</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="flow-box">
+    <strong>STORYBOARD FLOW — Page 8: create-campaign.html (Future: create-campaign.jsp &rarr; CampaignServlet)</strong><br>
+    <strong>ERD Tables:</strong> CAMPAIGNS (INSERT club_id, title, description, goal_amount, status='PENDING', verified_by=NULL)<br>
+    <strong>From:</strong> <a href="club-dashboard.html">club-dashboard.html</a><br>
+    <strong>Goes To:</strong> <a href="club-dashboard.html">club-dashboard.html</a> | <strong>Back:</strong> <a href="club-dashboard.html">club-dashboard.html</a>
+</div>
+
+<div class="nav">
+    <a href="index.html">DANA (Club Owner Portal)</a>
+    <a href="club-dashboard.html">&larr; Back to Club Dashboard</a>
+</div>
+
+<div class="box" style="max-width: 500px;">
+    <h2>Submit New Crowdfunding Campaign</h2>
+    <form>
+        <label>Campaign Title:</label>
+        <input type="text" placeholder="e.g. Smart Recycling Bin Prototype">
+
+        <label>Description:</label>
+        <textarea rows="4" placeholder="Explain project objectives and fund usage"></textarea>
+
+        <label>Goal Amount (RM):</label>
+        <input type="number" placeholder="2500.00">
+
+        <a class="btn btn-back" href="club-dashboard.html">&larr; Back (club-dashboard.html)</a>
+        <a class="btn" href="club-dashboard.html">Submit Campaign &rarr;</a>
+    </form>
+</div>
+
+</body>
+</html>

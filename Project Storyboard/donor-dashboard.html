@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DANA - Donor Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="flow-box">
+    <strong>STORYBOARD FLOW — Page 6: donor-dashboard.html (Future: donor-dashboard.jsp)</strong><br>
+    <strong>ERD Tables:</strong> PLEDGES JOIN CAMPAIGNS (WHERE donor_id = session.user_id)<br>
+    <strong>From:</strong> <a href="login.html">login.html</a> (role=DONOR) or <a href="pledge-checkout.html">pledge-checkout.html</a><br>
+    <strong>Goes To:</strong> <a href="index.html">index.html</a>, <a href="campaign-detail.html">campaign-detail.html</a> | <strong>Logout:</strong> <a href="login.html">login.html</a>
+</div>
+
+<div class="nav">
+    <a href="index.html">DANA (Donor Portal)</a>
+    <a href="index.html">Browse Campaigns</a>
+    <a href="login.html">Logout</a>
+</div>
+
+<div class="box">
+    <h2>My Pledge History</h2>
+    <table>
+        <tr>
+            <th>Pledge ID</th>
+            <th>Campaign Title</th>
+            <th>Amount (RM)</th>
+            <th>Pledged At</th>
+            <th>Action</th>
+        </tr>
+        <tr>
+            <td>#PL-104</td>
+            <td>Solar-Powered Campus Bus Stop</td>
+            <td>50.00</td>
+            <td>2026-11-29 14:30</td>
+            <td><a class="btn" href="campaign-detail.html">View Campaign &rarr;</a></td>
+        </tr>
+    </table>
+    <br>
+    <a class="btn btn-back" href="index.html">&larr; Back to Home (index.html)</a>
+</div>
+
+</body>
+</html>
