@@ -1,0 +1,43 @@
+CREATE TABLE USERS (
+    user_id INT NOT NULL GENERATED ALWAYS AS IDENTITY (START WITH 1, INCREMENT BY 1),
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    password_hash VARCHAR(255) NOT NULL,
+    role VARCHAR(20) NOT NULL, -- 'DONOR', 'CLUB', 'ADMIN'
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (user_id)
+);
+
+CREATE TABLE CLUBS (
+    club_id INT NOT NULL GENERATED ALWAYS AS IDENTITY (START WITH 1, INCREMENT BY 1),
+    owner_id INT NOT NULL,
+    club_name VARCHAR(100) NOT NULL,
+    description VARCHAR(500),
+    PRIMARY KEY (club_id),
+    FOREIGN KEY (owner_id) REFERENCES USERS(user_id)
+);
+
+CREATE TABLE CAMPAIGNS (
+    campaign_id INT NOT NULL GENERATED ALWAYS AS IDENTITY (START WITH 1, INCREMENT BY 1),
+    club_id INT NOT NULL,
+    verified_by INT, -- nullable until an admin verifies it
+    title VARCHAR(150) NOT NULL,
+    description VARCHAR(1000),
+    goal_amount DECIMAL(10, 2) NOT NULL,
+    status VARCHAR(20) DEFAULT 'DRAFT', -- 'DRAFT', 'VERIFIED', 'FROZEN', 'REJECTED'
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (campaign_id),
+    FOREIGN KEY (club_id) REFERENCES CLUBS(club_id),
+    FOREIGN KEY (verified_by) REFERENCES USERS(user_id)
+);
+
+CREATE TABLE PLEDGES (
+    pledge_id INT NOT NULL GENERATED ALWAYS AS IDENTITY (START WITH 1, INCREMENT BY 1),
+    campaign_id INT NOT NULL,
+    donor_id INT NOT NULL,
+    amount DECIMAL(10, 2) NOT NULL,
+    pledged_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (pledge_id),
+    FOREIGN KEY (campaign_id) REFERENCES CAMPAIGNS(campaign_id),
+    FOREIGN KEY (donor_id) REFERENCES USERS(user_id)
+);
